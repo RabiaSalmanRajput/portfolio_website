@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rabia | AI Engineer & Frontend Developer</title>
+    <style>
+        *{
+            margin: 0; padding: 0; box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body{
+            background: #f9f9f9;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3{
+            font-weight: 600;
+        }
+
+        a{
+            text-decoration: none;
+            color: #fff;
+        }
+
+        /* Container */
+        .container{
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* Hero Section */
+        .hero{
+            padding: 80px 0;
+            text-align: center;
+            background: #ffffff;
+        }
+
+        .hero h1{
+            font-size: 42px;
+            color: #333;
+        }
+
+        .hero p{
+            font-size: 18px;
+            margin: 15px 0;
+        }
+
+        .btn{
+            display: inline-block;
+            padding: 12px 28px;
+            background: #4a4aff;
+            color: #fff;
+            border-radius: 6px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn:hover{
+            background: #2d2dff;
+        }
+
+        /* Sections */
+        section{
+            padding: 70px 0;
+        }
+
+        section h2{
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 32px;
+        }
+
+        /* Skills */
+        .skills-grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .skill-card{
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        /* Projects */
+        .projects-grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card{
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .project-card h3{
+            margin-bottom: 10px;
+        }
+
+        /* Services */
+        .services-grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+            text-align: center;
+        }
+
+        .service-card{
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        /* Testimonials */
+        .testimonials{
+            background: white;
+        }
+
+        .testimonial-card{
+            max-width: 700px;
+            margin: auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            text-align: center;
+            font-style: italic;
+        }
+
+        /* Contact */
+        .contact-form{
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .contact-form input, .contact-form textarea{
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .contact-form button{
+            width: 100%;
+            padding: 12px;
+            background: #4a4aff;
+            border: none;
+            color: white;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover{
+            background: #2d2dff;
+        }
+
+        footer{
+            text-align: center;
+            padding: 25px;
+            background: #eee;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 600px){
+            .hero h1{
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <h1>Hi, I'm Rabia — AI Engineer & Frontend Developer</h1>
+            <p>I build intelligent, modern, and user-friendly digital experiences using HTML, CSS, TypeScript, Python, and the OpenAI Agents SDK.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">HTML</div>
+                <div class="skill-card">CSS</div>
+                <div class="skill-card">TypeScript</div>
+                <div class="skill-card">Python</div>
+                <div class="skill-card">OpenAI Agents SDK</div>
+                <div class="skill-card">Prompt Engineering</div>
+                <div class="skill-card">Context Engineering</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <h3>AI Language Translator</h3>
+                    <p>A context-aware translator built with Agents SDK.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Research Automation Agent</h3>
+                    <p>Auto-gathers, summarizes, and organizes research data.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Smart Form Assistant</h3>
+                    <p>AI-powered form helper that improves user experience.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="container">
+            <h2>Services</h2>
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <h3>AI Agent Development</h3>
+                    <p>Custom AI agents built for workflows & automation.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Frontend Development</h3>
+                    <p>Modern, clean, responsive UI using TypeScript + CSS.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Python Automation</h3>
+                    <p>Scripts for data processing and business automation.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Prompt Engineering</h3>
+                    <p>High-quality prompts that boost AI performance.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>Testimonials</h2>
+            <div class="testimonial-card">
+                “Rabia created an incredible AI agent for our workflow — fast, accurate, and professional!”
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required />
+                <input type="email" placeholder="Your Email" required />
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Rabia — AI Engineer & Frontend Developer
+    </footer>
+
+</body>
+</html>
